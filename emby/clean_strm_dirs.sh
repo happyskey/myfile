@@ -1,12 +1,25 @@
 #!/usr/bin/env bash
 # 文件名：clean_strm_dirs.sh
-# 用途：根据 .strm 文件内容匹配指定分享路径前缀，删除对应电影/综艺目录
-# 使用：先改 BASE_DIR 和 PATTERNS，再执行；默认只预览，加 --delete 才真删
+# 用法：./clean_strm_dirs.sh <目录> [--delete]
+# 示例：./clean_strm_dirs.sh /mnt/disk/xiaoyadata/xiaoya/ISO/电影
+#       ./clean_strm_dirs.sh /mnt/disk/xiaoyadata/xiaoya/ISO/电影 --delete
 
 set -euo pipefail
 
-# ========== 配置区 ==========
-BASE_DIR="/mnt/disk/xiaoyadata/xiaoya/ISO/电影"
+# ========== 参数检查 ==========
+if [[ $# -lt 1 ]]; then
+    echo "用法: $0 <目录> [--delete]" >&2
+    exit 1
+fi
+
+BASE_DIR="$1"
+DELETE_FLAG="${2:-}"
+
+if [[ ! -d "$BASE_DIR" ]]; then
+    echo "错误: 目录不存在: $BASE_DIR" >&2
+    exit 1
+fi
+
 PATTERNS_FILE="/tmp/patterns.txt"
 DELETE_LIST="/tmp/to_delete.txt"
 
@@ -54,11 +67,11 @@ echo "===================================="
 echo "共 $(wc -l < "$DELETE_LIST") 个目录"
 
 # ========== 删除（需显式 --delete） ==========
-if [[ "${1:-}" == "--delete" ]]; then
+if [[ "$DELETE_FLAG" == "--delete" ]]; then
     echo "开始删除..."
     xargs -r -d '\n' rm -rf -- < "$DELETE_LIST"
     echo "删除完成。"
 else
     echo "当前为预览模式，未删除。确认无误后执行："
-    echo "  $0 --delete"
+    echo "  $0 \"$BASE_DIR\" --delete"
 fi
