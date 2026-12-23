@@ -1,5 +1,5 @@
 #!/bin/bash
-SEARCH_DIR="/mnt/disk/xiaoyadata/xiaoya/json/media/ISO"
+SEARCH_DIR="/mnt/disk/xiaoyadata/xiaoya/json/media/115"
 DEST_PARENT="$1"
 
 if [ -z "${DEST_PARENT}" ] || [ ! -d "${DEST_PARENT}" ]; then
