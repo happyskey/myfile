@@ -139,21 +139,21 @@ curl -X POST -H "X-Emby-Token: e825ed6f7f8f44ffa0563cddaddce14d" -H "Content-Typ
 
 # 清理失效刮削文件
 if [ -d "$emby_dir/xiaoya/115/电视剧/kktv电视剧" ]; then
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/电视剧/kktv电视剧" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/电视剧/TVB港剧" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/电视剧/东南亚" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/电视剧/国产剧" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/电视剧/日韩剧" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/电视剧/欧美剧" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/电影" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/动漫/其它" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/动漫/剧场版" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/动漫/国漫" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/动漫/日漫" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/动漫/美漫" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/演唱会" --delete
-	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/115/纪录片" --delete
-bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$emby_dir/xiaoya/综艺/115" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/电视剧/kktv电视剧" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/电视剧/TVB港剧" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/电视剧/东南亚" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/电视剧/国产剧" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/电视剧/日韩剧" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/电视剧/欧美剧" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/电影" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/动漫/其它" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/动漫/剧场版" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/动漫/国漫" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/动漫/日漫" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/动漫/美漫" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/演唱会" --delete
+	bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/115/纪录片" --delete
+bash -c "$(curl -fsSL http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh)" -s "$xiaoya_dir/emby/xiaoya/综艺/115" --delete
 else
   echo "无需清理"
 fi
