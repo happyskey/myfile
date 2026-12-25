@@ -207,24 +207,24 @@ strmclear "${emby_dir%/}/xiaoya/国产剧专属/已完结的电视剧"
 strmclear "${emby_dir%/}/xiaoya/国产剧专属/已完结剧集补剧"
 
 # 清理115失效刮削文件
+wget -qO /data/emby/clean_strm_dirs.sh http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh && chmod +x /data/emby/clean_strm_dirs.sh
+SCRIPT="/data/emby/clean_strm_dirs.sh"
 if [ -d "/data/emby/xiaoya/115/电视剧/kktv电视剧" ]; then
-	SCRIPT="/tmp/clean_strm_dirs.sh"
-	wget -qO "$SCRIPT" http://web.happyskey.top:8108/myfile/emby/clean_strm_dirs.sh
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/电视剧/kktv电视剧" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/电视剧/TVB港剧" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/电视剧/东南亚" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/电视剧/国产剧" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/电视剧/日韩剧" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/电视剧/欧美剧" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/电影" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/动漫/其它" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/动漫/剧场版" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/动漫/国漫" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/动漫/日漫" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/动漫/美漫" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/演唱会" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/115/纪录片" --delete
-	bash "$SCRIPT" -s "/data/emby/xiaoya/综艺/115" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/电视剧/kktv电视剧" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/电视剧/TVB港剧" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/电视剧/东南亚" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/电视剧/国产剧" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/电视剧/日韩剧" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/电视剧/欧美剧" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/电影" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/动漫/其它" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/动漫/剧场版" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/动漫/国漫" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/动漫/日漫" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/动漫/美漫" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/演唱会" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/115/纪录片" --delete
+    bash "$SCRIPT" "/data/emby/xiaoya/综艺/115" --delete
 else
-  echo "无需清理"
+    echo "无需清理"
 fi
