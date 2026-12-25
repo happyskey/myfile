@@ -135,7 +135,9 @@ echo "共 $(wc -l < "$DELETE_LIST") 个目录"
 # ========== 删除（需显式 --delete） ==========
 if [[ "$DELETE_FLAG" == "--delete" ]]; then
     echo "开始删除..."
-    xargs -r -d '\n' rm -rf -- < "$DELETE_LIST"
+    while IFS= read -r dir; do
+        [[ -n "$dir" ]] && rm -rf -- "$dir"
+    done < "$DELETE_LIST"
     echo "删除完成。"
 else
     echo "当前为预览模式，未删除。确认无误后执行："
